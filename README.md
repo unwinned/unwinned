@@ -10,7 +10,7 @@ Right now the two of us are building [THINICE](https://github.com/nightloom-dev/
 
 [Finder](https://t.me/tryfinderbot) is our Telegram bot that looks for freelance orders. It reads Telegram chats, Reddit, Hacker News, LinkedIn and small forums, throws out the ads and spam, and sends you what fits. I use it myself.
 
-[ISY](https://iseeyaai.com), also ours, reviews pull requests written by AI agents. It reads the whole session behind the PR, because the diff alone doesn't tell you how the agent got there. The [CLI](https://github.com/nightloom-dev/ISY-cli) is open source.
+[ISY](https://github.com/nightloom-dev/ISY-app), also ours, reviews pull requests written by AI agents. It reads the whole session behind the PR, because the diff alone doesn't tell you how the agent got there. The hosted service is closed, the code is open source.
 
 [Connect Anything](https://github.com/nightloom-dev/connect_anything) took first place in the Aurora track at the Encode × Solana hackathon this November. It takes a Solana program and turns it into a button you can press from an EVM wallet. Naezo and I are still building it, and you can [try it here](https://connect-anything-pi.vercel.app).
 
